@@ -1,0 +1,155 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #f9f9f9;
+}
+
+section{
+    text-align: center;
+    padding: 20px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.container div{
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 30px;
+    margin: 20px;
+    border: 1px solid blueviolet;
+    border-radius: 50%;
+    padding: 8px;
+    transition: 0.3s;
+}
+.container div:hover{
+    background-color: blueviolet;
+    scale: 1.2;
+}
+
+#winMenu{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media (min-width: 576px) {
+    .container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 768px) { 
+    .container{
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .container div{
+        height: 70px;
+        width: 70px;
+        margin: 20px;
+        padding: 8px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container{
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+     .container div{
+        height: 80px;
+        width: 80px;
+        font-size: 30px;
+        margin: 20px;
+        padding: 8px;
+    }
+ }
+
+.menu button, .containerBtn, .againBtn{
+    padding: 10px 30px;
+    border: 1px solid blueviolet;
+    background-color: #fff;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu button:hover{
+    scale: 1.2;
+    background-color: blueviolet;
+    box-shadow: 0px 10px 13px -7px rgb(0, 0, 0);
+}
+
+.menu select{
+    margin: 15px;
+    padding: 4px 20px;
+    transition: 0.3s;
+}
+.menu select:hover{
+    scale: 1.1;
+    box-shadow: 0px 10px 13px -7px #000000;
+}
+
+.results{
+    display: flex;
+    flex-direction: column;
+}
+
+#pointsInfo, #attemptsInfo{
+    font-size: 25px;
+}
+
+.containerBtn{
+    display: none;
+    background-color: blueviolet;
+    font-weight: bold;
+}
+.containerBtn:hover, .againBtn:hover{
+    scale: 1.2;
+    background-color: rgb(0, 0, 0, 0);
+    box-shadow: 0px 10px 13px -7px rgb(0, 0, 0);
+}
+.containerBtn:active, .menu button:active, .againBtn:active{
+    scale: 1.0;
+    border: 3px solid blueviolet;
+}
+
+h2{
+    font-size: 30px;
+}
+
+.pointsInfo, .attemptsInfo{
+    margin-bottom: 10px;
+}
+
+span{
+    color: blueviolet;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.againBtn{
+    margin: 15px;
+}
+
+footer{
+    margin: 20px;
+}

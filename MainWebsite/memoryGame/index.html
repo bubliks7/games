@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gra pamięciowa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="menu">
+        <h1>Witaj w grze pamięciowej</h1>
+        <p>Musisz znaleść podobne karty w jak najmniejszej ilości ruchów.</p>
+        <div>
+            <select name="changeLvl" id="changeLvl">
+                <option value="easy">Poziom: Łatwy</option>
+                <option value="mid">Poziom: Średni</option>
+                <option value="hard">Poziom: Trudny</option>
+            </select>
+        </div>
+        <button id="start">Rozpocznij gre</button>
+    </section>
+
+    <div id="winMenu">
+        <h2>Brawo wygrałeś</h2>
+        <button class="againBtn" id="playAgain">Zagraj ponownie</button>
+    </div>
+    
+    <div class="results">
+        <p id="pointsInfo"><span></span></p>
+        <p id="attemptsInfo"><span></span></p>
+    </div>
+
+    <div id="con" class="container">
+
+    </div>
+    <button class="containerBtn" id="back">Wróć</button>
+
+    <footer>
+        <a href="../index.html">Powrót do strony głownej</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
