@@ -11,16 +11,45 @@
         <h1>Witaj w grze papier kamień nożyce</h1>
     </header>
     <main>
-        <p id="warning"></p>
+        <p id="warning">???</p>
         <div id="container" class="box">
             <div id="paper">
-                <div><img src="./images/papier.png" alt="Papier"></div>
+                <img src="./images/papier.png" alt="Papier">
             </div>
             <div id="rock">
                 <img src="./images/kamien.png" alt="Kamień">
             </div>
             <div id="scissors">
                 <img src="./images/nozyce.png" alt="Nożyczki">
+            </div>
+        </div>
+
+        <div class="results">
+            <div class="side">
+                <span>TY</span>
+                <span id="yourIcon">-</span>
+            </div>
+            <span>VS</span>
+            <div class="side">
+                <span>PC</span>
+                <span id="pcIcon">-</span>
+            </div>
+        </div>
+
+        <div class="scores">
+            <div class="scoreTY">
+                <span id="youSpan">TY</span>
+                <span id="wScore">0</span>
+            </div>
+
+            <div class="scoreDraw">
+                <span id="drawSpan">REMIS</span>
+                <span id="dScore">0</span>
+            </div>
+
+            <div class="scorePC">
+                <span id="pcSpan">PC</span>
+                <span id="lScore">0</span>
             </div>
         </div>
     </main>
