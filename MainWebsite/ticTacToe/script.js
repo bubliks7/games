@@ -19,7 +19,7 @@ let gameOver = false;
 let scoreO = 0;
 let scoreX = 0;
 
-const wins = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+const wins = [[0,1,2], [3,4,5], [6,7,8], [0,3,6], [1,4,7], [2,5,8], [0,4,8], [2,4,6]];
 
 function game(field){
     let circleTurn = false;
@@ -49,10 +49,13 @@ let lockedFields = [];
 function winners(){
     const mappedFields = [...fields].map(element => element.textContent);
     // console.log(mappedFields);
-    for(const [a, b, c] of wins){
-        if(mappedFields[a] && mappedFields[a] === mappedFields[b] && mappedFields[b] === mappedFields[c]) return mappedFields[a];
-    }
-
+    let winner = null;
+    wins.forEach(([a, b, c]) => {
+        if(mappedFields[a] && mappedFields[a] === mappedFields[b] && mappedFields[b] === mappedFields[c]){
+            winner = mappedFields[a];
+        }
+    });
+    if(winner) return winner;
     if(mappedFields.every(f => f !== "")) return "remis";
 }
 

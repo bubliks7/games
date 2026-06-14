@@ -123,5 +123,4 @@ function check(){
         }, 1000)
     }
 }
-
 // console.log(cards);
